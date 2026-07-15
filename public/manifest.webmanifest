@@ -1,10 +1,13 @@
-{
-  "name": "GymGyte — Free Diet & Workout Plan Maker",
+﻿{
+  "name": "GymGyte â€” Free Diet & Workout Plan Maker",
   "short_name": "GymGyte",
   "description": "Free diet, Indian budget meal, and workout plan generators. Instant PDF, no signup.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0a0a0a",
   "theme_color": "#84cc16",
-  "icons": [{ "src": "/favicon.ico", "sizes": "any", "type": "image/x-icon" }]
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/favicon.ico", "sizes": "any", "type": "image/x-icon", "purpose": "any" }
+  ]
 }

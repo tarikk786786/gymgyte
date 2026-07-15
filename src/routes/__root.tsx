@@ -1,4 +1,4 @@
-import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+﻿import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import {
   Outlet,
   Link,
@@ -76,7 +76,7 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
 }
 
 // Sitewide defaults only. Page-specific title/description/canonical/og:image
-// live in each leaf route's head(). Do NOT add og:image here — root head()
+// live in each leaf route's head(). Do NOT add og:image here â€” root head()
 // concatenates into every match and would override every leaf's share image.
 const ORG_JSON_LD = {
   "@context": "https://schema.org",
@@ -108,12 +108,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "theme-color", content: "#84cc16" },
       { name: "robots", content: "index, follow" },
       { name: "author", content: "Tarik Islam" },
-      // Sitewide fallback title/description — leaf routes override these.
-      { title: "GymGyte — Free Diet & Workout Plan Maker" },
+      // Sitewide fallback title/description â€” leaf routes override these.
+      { title: "GymGyte â€” Free Diet & Workout Plan Maker" },
       {
         name: "description",
         content:
-          "Free tools by Tarik Islam (tarikislam.in) to generate personalized diet plans, Indian budget meal plans, and weekly workout splits — instant PDF, no signup.",
+          "Free tools by Tarik Islam (tarikislam.in) to generate personalized diet plans, Indian budget meal plans, and weekly workout splits â€” instant PDF, no signup.",
       },
       { property: "og:site_name", content: "GymGyte" },
       { property: "og:type", content: "website" },
@@ -123,7 +123,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     ],
     links: [
       { rel: "stylesheet", href: appCss },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
+      { rel: "alternate icon", href: "/favicon.ico", type: "image/x-icon" },
       { rel: "apple-touch-icon", href: "/favicon.ico" },
       { rel: "manifest", href: "/manifest.webmanifest" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
@@ -167,7 +168,7 @@ function RootComponent() {
 
   return (
     <QueryClientProvider client={queryClient}>
-      {/* Skip link — first focusable element for keyboard users */}
+      {/* Skip link â€” first focusable element for keyboard users */}
       <a
         href="#main-content"
         className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-[var(--electric)] focus:px-4 focus:py-2 focus:text-sm focus:font-black focus:uppercase focus:tracking-tighter focus:text-black focus:shadow-[0_0_0_3px_rgba(0,0,0,0.6)]"
